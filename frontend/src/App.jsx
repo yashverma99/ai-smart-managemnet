@@ -28,7 +28,7 @@ import {
   YAxis,
 } from "recharts";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "";
 const BASELINE = { residents: 100, inlet_turbidity: 133, inlet_ph: 7.2, filter_days_used: 10 };
 const PIPELINE = [
   {
